@@ -153,13 +153,14 @@
           <button class="button">1</button>
           <button class="button">2</button>
           <button class="button">3</button>
-          <button class="button operator">–</button>
+          <button class="button operator">+</button>
         </div>
         <div>
-          <button class="button">00</button>
+          
           <button class="button">0</button>
           <button class="button">.</button>
-          <button class="button operator">%</button>
+           <button class="button operator">%</button>
+          <button class="button operator">-</button>
         </div>
         <div>
           <button class="button equalBtn">=</button>
@@ -189,7 +190,7 @@
             let expression = string
               .replace(/÷/g, '/')
               .replace(/×/g, '*')
-              .replace(/–/g, '-')
+              
               .replace(/%/g, '/100');
             expression = expression.replace(/(\d+(?:\.\d+)?)%/g, '($1/100)');
             string = Function('"use strict"; return (' + expression + ')')();
